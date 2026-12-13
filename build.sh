@@ -8,4 +8,4 @@ set -eux
 	--target es2015 \
 	index.ts
 
-./node_modules/.bin/oxfmt index.js
+./node_modules/.bin/oxfmt index.*

@@ -1,7 +1,6 @@
 /*-*.*.*.tgz
 coverage
-dist
 node_modules
 
-index.js
-index.d.ts
+*.js
+*.d.ts
